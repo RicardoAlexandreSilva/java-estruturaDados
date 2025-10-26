@@ -1,0 +1,34 @@
+package com.dadosestruturaaulas;
+
+import java.util.ArrayList;
+
+public class Aula12 {
+
+    public static void main(String[] args) {
+
+        ArrayList<String> arrayList = new ArrayList<>();
+        arrayList.add("A");
+        arrayList.add("B");
+
+        System.out.println(arrayList);
+
+        arrayList.add(1,"C");
+        System.out.println(arrayList);
+
+          boolean  existe = arrayList.contains("A");
+          if(existe){
+              System.out.println("Elemento existe no array");
+          }else {
+              System.out.println("Elemento nao existe  no array");
+          }
+
+          int pos = arrayList.indexOf("B");
+        if(pos > -1){
+            System.out.println("Elemento existe no array" +pos);
+        }else {
+            System.out.println("Elemento nao existe  no array"+ pos);
+        }
+
+        System.out.println(arrayList.get(2));
+    }
+}
